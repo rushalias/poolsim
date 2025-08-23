@@ -1,0 +1,2 @@
+# poolsim
+Pool (Billiards) simulation
